@@ -1,2 +1,61 @@
 # GroupPunch-Github-Repository
 Python Project
+# Python Programming Project
+
+## Project Title
+Smart Parking Management and Vehicle Relocation System
+
+## 1. Introduction
+The Parking Management System is a Python-based project developed using Google Colab. It is designed to manage parking activities efficiently through a simple and user-friendly program.
+
+## 2. Objective
+The main objective of this project is to understand and implement Python programming concepts to perform basic parking management operations.
+
+## 3. Problem Statement
+Managing parking spaces manually can be time-consuming and inefficient. This project aims to simplify parking management by automating basic operations using Python.
+
+## 4. Technologies Used
+- Programming Language: Python
+- Platform: Google Colab
+- Repository: GitHub
+
+## 5. Features
+- Accepts user input.
+- Processes parking-related information.
+- Uses conditional statements and loops.
+- Displays appropriate output.
+- Provides a simple interactive interface.
+
+## 6. Python Concepts Used
+- Variables and Data Types
+- Input and Output Functions
+- Conditional Statements (if-elif-else)
+- Loops
+- Operators
+- Functions (if applicable)
+
+## 7. How to Run the Project
+1. Open Google Colab.
+2. Upload the project notebook (`.ipynb`).
+3. Open the notebook.
+4. Execute the code cells sequentially.
+5. Provide the required inputs.
+6. Observe the generated outputs.
+
+## 8. Project Platform
+**Google Colab:** https://colab.research.google.com/
+
+## 9. Expected Outcome
+The program successfully performs the specified parking management operations and displays the results based on user input.
+
+## 10. Conclusion
+This project provides practical experience in Python programming and demonstrates how basic programming concepts can be applied to solve real-world problems.
+
+## 11. Author Details
+- Name: Chaiti Acharyya
+- Department: Computer Science and Engineering
+- Course: B.Tech CSE
+- Year: 2nd Year
+
+---
+Developed using Python on Google Colab.
