@@ -1,0 +1,238 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyO9kWCTGyWTN3pUNPnnDo08",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/chaitiacharyya-gif/GroupPunch-Github-Repository/blob/main/Flow%20of%20Control\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a=int(input(\"enter a number\"))\n",
+        "b=int(input(\"enter a number\"))\n",
+        "c=int(input(\"enter a number\"))\n",
+        "sum=a+b+c\n",
+        "print(sum)\n",
+        "if (a==b==c):\n",
+        "  print(\"sum not possible\")\n",
+        "elif(a==b or b==c or c==a):\n",
+        "  print(\"value is not possible\")\n",
+        "elif (a!=b):\n",
+        "  sum1=a+b\n",
+        "  print(sum1)\n",
+        "elif(b!=c):\n",
+        "  sum2=b+c\n",
+        "  print(sum2)\n",
+        "elif(c!=a):\n",
+        "  sum3=c+a\n",
+        "  print(sum3)\n",
+        "\n",
+        "\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ulsUInlvLGXt",
+        "outputId": "4687093d-53b1-48d3-95cd-881aa70c3e9e"
+      },
+      "execution_count": 10,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "enter a number4\n",
+            "enter a number5\n",
+            "enter a number5\n",
+            "14\n",
+            "value is not possible\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 8,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Nmz2elL-KXbj",
+        "outputId": "3e6b1b33-4543-477f-e141-4db0421a9482"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "enter a number4\n",
+            "enter a number5\n",
+            "enter a number5\n",
+            "value is not possible\n"
+          ]
+        }
+      ],
+      "source": [
+        "a=int(input(\"enter a number\"))\n",
+        "b=int(input(\"enter a number\"))\n",
+        "c=int(input(\"enter a number\"))\n",
+        "if (a==b==c):\n",
+        "  print(\"sum not possible\")\n",
+        "elif(a==b or b==c or c==a):\n",
+        "  print(\"value is not possible\")"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a=int(input(\"enter a number\"))\n",
+        "b=int(input(\"enter a number\"))\n",
+        "c=int(input(\"enter a number\"))\n",
+        "d=int(input(\"enter a number\"))\n",
+        "e=int(input(\"enter a number\"))\n",
+        "if (a%b==0 or a%c==0 or a%d==0 or a%e==0):\n",
+        "  print(\"multiple of a\")\n",
+        "elif (b%a==0 or b%c==0 or b%d==0 or b%e==0):\n",
+        "   print(\"multiple of b\")\n",
+        "elif (c%a==0 or c%b==0 or c%d==0 or c%e==0):\n",
+        "   print(\"multiple of c\")\n",
+        "elif (d%a==0 or d%b==0 or d%c==0 or d%e==0):\n",
+        "   print(\"multiple of d\")\n",
+        "elif (e%a==0 or e%b==0 or e%c==0 or e%d==0):\n",
+        "   print(\"multiple of e\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "7dj9gil7R5Sd",
+        "outputId": "f207e3bb-715d-436e-b936-36c7ec49de24"
+      },
+      "execution_count": 17,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "enter a number4\n",
+            "enter a number2\n",
+            "enter a number6\n",
+            "enter a number3\n",
+            "enter a number7\n",
+            "multiple of a\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a=int(input(\"enter a number\"))\n",
+        "r=int(input(\"enter a number\"))\n",
+        "if a==1:\n",
+        "  area=3.14*(r**2)\n",
+        "  print(area)\n",
+        "elif a==2:\n",
+        "  perimeter=2*3.14*r\n",
+        "  print(perimeter)\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "kywHErohVUrm",
+        "outputId": "259d08ae-64ff-461d-aca4-7e7c224bbffb"
+      },
+      "execution_count": 22,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "enter a number2\n",
+            "enter a number4\n",
+            "25.12\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a=int(input(\"enter a number\"))\n",
+        "b=int(input(\"enter a number\"))\n",
+        "o=input(\"enter a operator\")=\n",
+        "if o==\"+\":\n",
+        "  print(a+b)\n",
+        "elif o==\"-\":\n",
+        "  print(a-b)\n",
+        "elif o==\"*\":\n",
+        "  print(a*b)\n",
+        "elif o==\"/\":\n",
+        "  print(a/b)\n",
+        "elif o==\"//\":\n",
+        "  print(a//b)\n",
+        "elif o==\"%\":\n",
+        "  print(a%b)\n",
+        "\n",
+        "\n",
+        "\n",
+        "\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "vGHJ3bcvXnHW",
+        "outputId": "f0371a68-b4ed-4051-9715-88402f194fad"
+      },
+      "execution_count": 32,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "enter a number5\n",
+            "enter a number8\n",
+            "enter a operator+\n",
+            "13\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "Q3d1tEmdXWru"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
